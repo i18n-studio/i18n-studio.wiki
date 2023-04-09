@@ -1,4 +1,4 @@
-# Analyzer
+# General
 
 The analyser is a core functionality of i18n-studio. We distinguish here between two different forms of analyses:
 
